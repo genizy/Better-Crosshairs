@@ -68,7 +68,7 @@ public class CrosshairConfig {
                     return loaded;
                 }
             }
-        } catch (Exception _) {
+        } catch (Exception unused) {
         }
         CrosshairConfig fresh = new CrosshairConfig();
         instance = fresh;
@@ -80,7 +80,7 @@ public class CrosshairConfig {
         try {
             Files.createDirectories(PATH.getParent());
             Files.writeString(PATH, GSON.toJson(this), StandardCharsets.UTF_8);
-        } catch (IOException _) {
+        } catch (IOException unused) {
         }
     }
 
